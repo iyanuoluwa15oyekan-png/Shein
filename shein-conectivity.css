@@ -1,0 +1,22 @@
+@font-face {
+    font-family: "mulish";
+    src: url(./Mulish-VariableFont_wght.ttf);
+}
+
+* {
+    font-family: "mulish";
+}
+body{
+    overflow-x: hidden;
+}
+
+.container-fluid{
+    background-color: #fff; 
+    position: sticky; 
+    top: 0;
+}
+.foot-bottom a{
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+}
